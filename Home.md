@@ -46,4 +46,19 @@ CREATE TABLE `presign` (
 ) ENGINE=InnoDB AUTO_INCREMENT=276815 DEFAULT CHARSET=latin1
 
 
+CREATE TABLE `follow_up` (
+  `id` int(11) NOT NULL AUTO_INCREMENT,
+  `name` varchar(200) NOT NULL,
+  `email` varchar(300) NOT NULL,
+  `php_session` varchar(300) NOT NULL,
+  `status` varchar(300) NOT NULL DEFAULT 'NEW',
+  `petition_id` int(10) NOT NULL,
+  `feedback_message` text NOT NULL,
+  `system_response` text NOT NULL,
+  `date_sent` date NOT NULL,
+  PRIMARY KEY (`id`),
+  UNIQUE KEY `email` (`email`)
+) ENGINE=InnoDB AUTO_INCREMENT=3104 DEFAULT CHARSET=latin1
+
+
 </pre>
