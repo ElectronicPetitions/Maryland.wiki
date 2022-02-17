@@ -1,5 +1,8 @@
-Welcome to the Maryland wiki!
+# Welcome to the Maryland wiki!
 
+## Information on database setup for install
+
+<pre>
 CREATE TABLE `signatures` (
   `id` int(11) NOT NULL AUTO_INCREMENT,
   `VTRID` int(11) NOT NULL,
@@ -19,3 +22,4 @@ CREATE TABLE `signatures` (
   `php_session_id` varchar(100) NOT NULL,
   PRIMARY KEY (`id`)
 ) ENGINE=InnoDB AUTO_INCREMENT=10519 DEFAULT CHARSET=latin1
+</pre>
