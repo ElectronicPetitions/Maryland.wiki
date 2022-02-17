@@ -22,4 +22,28 @@ CREATE TABLE `signatures` (
   `php_session_id` varchar(100) NOT NULL,
   PRIMARY KEY (`id`)
 ) ENGINE=InnoDB AUTO_INCREMENT=10519 DEFAULT CHARSET=latin1
+
+
+CREATE TABLE `presign` (
+  `id` int(11) NOT NULL AUTO_INCREMENT,
+  `action_on` varchar(100) NOT NULL,
+  `only_date` date NOT NULL,
+  `php_session_id` varchar(300) NOT NULL,
+  `php_page` varchar(300) NOT NULL,
+  `name` varchar(200) NOT NULL,
+  `petition` varchar(200) NOT NULL,
+  `invite` varchar(200) NOT NULL,
+  `invite_error` varchar(200) NOT NULL,
+  `email_for_follow_up` varchar(200) NOT NULL,
+  `phone_for_validation` varchar(200) NOT NULL,
+  `presign_status` varchar(200) DEFAULT 'NEW',
+  `ip_address` varchar(300) NOT NULL,
+  `browser_string` varchar(300) NOT NULL,
+  PRIMARY KEY (`id`),
+  KEY `email_for_follow_up` (`email_for_follow_up`),
+  KEY `php_page` (`php_page`),
+  KEY `only_date` (`only_date`)
+) ENGINE=InnoDB AUTO_INCREMENT=276815 DEFAULT CHARSET=latin1
+
+
 </pre>
